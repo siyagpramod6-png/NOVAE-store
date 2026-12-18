@@ -1,0 +1,952 @@
+[
+  {
+    "id": 1,
+    "name": "Essential Oversized Tee",
+    "category": "Clothing",
+    "collection": "Men",
+    "price": "\u20b91,599",
+    "color": "Black",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-001",
+    "stock": 13,
+    "description": "Essential Oversized Tee from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-001.svg"
+  },
+  {
+    "id": 2,
+    "name": "Premium Cotton Hoodie",
+    "category": "Clothing",
+    "collection": "Men",
+    "price": "\u20b92,499",
+    "color": "Charcoal",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-002",
+    "stock": 14,
+    "description": "Premium Cotton Hoodie from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-002.svg"
+  },
+  {
+    "id": 3,
+    "name": "Minimal Crewneck Sweatshirt",
+    "category": "Clothing",
+    "collection": "Men",
+    "price": "\u20b92,199",
+    "color": "Ivory",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-003",
+    "stock": 15,
+    "description": "Minimal Crewneck Sweatshirt from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-003.svg"
+  },
+  {
+    "id": 4,
+    "name": "Relaxed Fit Shirt",
+    "category": "Clothing",
+    "collection": "Men",
+    "price": "\u20b91,899",
+    "color": "White",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-004",
+    "stock": 16,
+    "description": "Relaxed Fit Shirt from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-004.svg"
+  },
+  {
+    "id": 5,
+    "name": "Structured Overshirt",
+    "category": "Clothing",
+    "collection": "Men",
+    "price": "\u20b92,799",
+    "color": "Stone",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-005",
+    "stock": 17,
+    "description": "Structured Overshirt from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-005.svg"
+  },
+  {
+    "id": 6,
+    "name": "Classic Bomber Jacket",
+    "category": "Clothing",
+    "collection": "Men",
+    "price": "\u20b92,999",
+    "color": "Black",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-006",
+    "stock": 18,
+    "description": "Classic Bomber Jacket from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-006.svg"
+  },
+  {
+    "id": 7,
+    "name": "Textured Knit Polo",
+    "category": "Clothing",
+    "collection": "Men",
+    "price": "\u20b92,299",
+    "color": "Grey",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-007",
+    "stock": 19,
+    "description": "Textured Knit Polo from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-007.svg"
+  },
+  {
+    "id": 8,
+    "name": "Everyday Straight Trousers",
+    "category": "Clothing",
+    "collection": "Men",
+    "price": "\u20b92,199",
+    "color": "Black",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-008",
+    "stock": 20,
+    "description": "Everyday Straight Trousers from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-008.svg"
+  },
+  {
+    "id": 9,
+    "name": "Tailored Chinos",
+    "category": "Clothing",
+    "collection": "Men",
+    "price": "\u20b92,499",
+    "color": "Beige",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-009",
+    "stock": 21,
+    "description": "Tailored Chinos from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-009.svg"
+  },
+  {
+    "id": 10,
+    "name": "Premium Zip Hoodie",
+    "category": "Clothing",
+    "collection": "Men",
+    "price": "\u20b92,699",
+    "color": "Grey",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-010",
+    "stock": 22,
+    "description": "Premium Zip Hoodie from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-010.svg"
+  },
+  {
+    "id": 11,
+    "name": "Ribbed Long Sleeve Tee",
+    "category": "Clothing",
+    "collection": "Men",
+    "price": "\u20b91,699",
+    "color": "White",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-011",
+    "stock": 23,
+    "description": "Ribbed Long Sleeve Tee from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-011.svg"
+  },
+  {
+    "id": 12,
+    "name": "Oxford Button Shirt",
+    "category": "Clothing",
+    "collection": "Men",
+    "price": "\u20b92,399",
+    "color": "Blue",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-012",
+    "stock": 24,
+    "description": "Oxford Button Shirt from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-012.svg"
+  },
+  {
+    "id": 13,
+    "name": "Minimal Track Jacket",
+    "category": "Clothing",
+    "collection": "Men",
+    "price": "\u20b92,899",
+    "color": "Black",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-013",
+    "stock": 25,
+    "description": "Minimal Track Jacket from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-013.svg"
+  },
+  {
+    "id": 14,
+    "name": "Relaxed Cargo Pants",
+    "category": "Clothing",
+    "collection": "Men",
+    "price": "\u20b92,599",
+    "color": "Olive",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-014",
+    "stock": 26,
+    "description": "Relaxed Cargo Pants from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-014.svg"
+  },
+  {
+    "id": 15,
+    "name": "Waffle Knit Sweater",
+    "category": "Clothing",
+    "collection": "Men",
+    "price": "\u20b92,799",
+    "color": "Cream",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-015",
+    "stock": 27,
+    "description": "Waffle Knit Sweater from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-015.svg"
+  },
+  {
+    "id": 16,
+    "name": "Linen Blend Shirt",
+    "category": "Clothing",
+    "collection": "Men",
+    "price": "\u20b92,199",
+    "color": "Sand",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-016",
+    "stock": 28,
+    "description": "Linen Blend Shirt from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-016.svg"
+  },
+  {
+    "id": 17,
+    "name": "Classic Denim Shirt",
+    "category": "Clothing",
+    "collection": "Men",
+    "price": "\u20b92,499",
+    "color": "Indigo",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-017",
+    "stock": 29,
+    "description": "Classic Denim Shirt from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-017.svg"
+  },
+  {
+    "id": 18,
+    "name": "Premium Polo Tee",
+    "category": "Clothing",
+    "collection": "Men",
+    "price": "\u20b91,899",
+    "color": "Navy",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-018",
+    "stock": 12,
+    "description": "Premium Polo Tee from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-018.svg"
+  },
+  {
+    "id": 19,
+    "name": "Pleated Wide Trousers",
+    "category": "Clothing",
+    "collection": "Men",
+    "price": "\u20b92,699",
+    "color": "Charcoal",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-019",
+    "stock": 13,
+    "description": "Pleated Wide Trousers from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-019.svg"
+  },
+  {
+    "id": 20,
+    "name": "Lightweight Puffer Vest",
+    "category": "Clothing",
+    "collection": "Men",
+    "price": "\u20b92,999",
+    "color": "Black",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-020",
+    "stock": 14,
+    "description": "Lightweight Puffer Vest from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-020.svg"
+  },
+  {
+    "id": 21,
+    "name": "Sculpted Knit Top",
+    "category": "Clothing",
+    "collection": "Women",
+    "price": "\u20b91,799",
+    "color": "Ivory",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-021",
+    "stock": 15,
+    "description": "Sculpted Knit Top from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-021.svg"
+  },
+  {
+    "id": 22,
+    "name": "Relaxed Fit Blazer",
+    "category": "Clothing",
+    "collection": "Women",
+    "price": "\u20b92,999",
+    "color": "Black",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-022",
+    "stock": 16,
+    "description": "Relaxed Fit Blazer from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-022.svg"
+  },
+  {
+    "id": 23,
+    "name": "Minimal Satin Shirt",
+    "category": "Clothing",
+    "collection": "Women",
+    "price": "\u20b92,399",
+    "color": "Champagne",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-023",
+    "stock": 17,
+    "description": "Minimal Satin Shirt from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-023.svg"
+  },
+  {
+    "id": 24,
+    "name": "Ribbed Midi Dress",
+    "category": "Clothing",
+    "collection": "Women",
+    "price": "\u20b92,799",
+    "color": "Black",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-024",
+    "stock": 18,
+    "description": "Ribbed Midi Dress from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-024.svg"
+  },
+  {
+    "id": 25,
+    "name": "Everyday Wide Leg Trousers",
+    "category": "Clothing",
+    "collection": "Women",
+    "price": "\u20b92,499",
+    "color": "Stone",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-025",
+    "stock": 19,
+    "description": "Everyday Wide Leg Trousers from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-025.svg"
+  },
+  {
+    "id": 26,
+    "name": "Soft Touch Cardigan",
+    "category": "Clothing",
+    "collection": "Women",
+    "price": "\u20b92,599",
+    "color": "Cream",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-026",
+    "stock": 20,
+    "description": "Soft Touch Cardigan from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-026.svg"
+  },
+  {
+    "id": 27,
+    "name": "Premium Cotton Tee",
+    "category": "Clothing",
+    "collection": "Women",
+    "price": "\u20b91,599",
+    "color": "White",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-027",
+    "stock": 21,
+    "description": "Premium Cotton Tee from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-027.svg"
+  },
+  {
+    "id": 28,
+    "name": "Textured Co-ord Top",
+    "category": "Clothing",
+    "collection": "Women",
+    "price": "\u20b92,199",
+    "color": "Taupe",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-028",
+    "stock": 22,
+    "description": "Textured Co-ord Top from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-028.svg"
+  },
+  {
+    "id": 29,
+    "name": "Tailored Straight Pants",
+    "category": "Clothing",
+    "collection": "Women",
+    "price": "\u20b92,499",
+    "color": "Charcoal",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-029",
+    "stock": 23,
+    "description": "Tailored Straight Pants from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-029.svg"
+  },
+  {
+    "id": 30,
+    "name": "Classic Denim Jacket",
+    "category": "Clothing",
+    "collection": "Women",
+    "price": "\u20b92,899",
+    "color": "Blue",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-030",
+    "stock": 24,
+    "description": "Classic Denim Jacket from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-030.svg"
+  },
+  {
+    "id": 31,
+    "name": "Elegant Knit Dress",
+    "category": "Clothing",
+    "collection": "Women",
+    "price": "\u20b92,999",
+    "color": "Grey",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-031",
+    "stock": 25,
+    "description": "Elegant Knit Dress from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-031.svg"
+  },
+  {
+    "id": 32,
+    "name": "Linen Blend Tunic",
+    "category": "Clothing",
+    "collection": "Women",
+    "price": "\u20b92,199",
+    "color": "Sand",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-032",
+    "stock": 26,
+    "description": "Linen Blend Tunic from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-032.svg"
+  },
+  {
+    "id": 33,
+    "name": "Minimal Zip Sweatshirt",
+    "category": "Clothing",
+    "collection": "Women",
+    "price": "\u20b92,299",
+    "color": "Grey",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-033",
+    "stock": 27,
+    "description": "Minimal Zip Sweatshirt from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-033.svg"
+  },
+  {
+    "id": 34,
+    "name": "Pleated Midi Skirt",
+    "category": "Clothing",
+    "collection": "Women",
+    "price": "\u20b92,399",
+    "color": "Black",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-034",
+    "stock": 28,
+    "description": "Pleated Midi Skirt from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-034.svg"
+  },
+  {
+    "id": 35,
+    "name": "Relaxed Poplin Shirt",
+    "category": "Clothing",
+    "collection": "Women",
+    "price": "\u20b91,999",
+    "color": "White",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-035",
+    "stock": 29,
+    "description": "Relaxed Poplin Shirt from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-035.svg"
+  },
+  {
+    "id": 36,
+    "name": "Structured Waistcoat",
+    "category": "Clothing",
+    "collection": "Women",
+    "price": "\u20b92,699",
+    "color": "Beige",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-036",
+    "stock": 12,
+    "description": "Structured Waistcoat from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-036.svg"
+  },
+  {
+    "id": 37,
+    "name": "Soft Lounge Set",
+    "category": "Clothing",
+    "collection": "Women",
+    "price": "\u20b92,799",
+    "color": "Mauve",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-037",
+    "stock": 13,
+    "description": "Soft Lounge Set from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-037.svg"
+  },
+  {
+    "id": 38,
+    "name": "Classic Crewneck Sweater",
+    "category": "Clothing",
+    "collection": "Women",
+    "price": "\u20b92,499",
+    "color": "Ivory",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-038",
+    "stock": 14,
+    "description": "Classic Crewneck Sweater from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-038.svg"
+  },
+  {
+    "id": 39,
+    "name": "Everyday Denim",
+    "category": "Clothing",
+    "collection": "Women",
+    "price": "\u20b92,599",
+    "color": "Indigo",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-039",
+    "stock": 15,
+    "description": "Everyday Denim from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-039.svg"
+  },
+  {
+    "id": 40,
+    "name": "Premium Longline Coat",
+    "category": "Clothing",
+    "collection": "Women",
+    "price": "\u20b92,999",
+    "color": "Camel",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "sku": "NV-040",
+    "stock": 16,
+    "description": "Premium Longline Coat from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-040.svg"
+  },
+  {
+    "id": 41,
+    "name": "Court Low Sneakers",
+    "category": "Shoes",
+    "collection": "Shoes",
+    "price": "\u20b92,999",
+    "color": "White",
+    "sizes": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "sku": "NV-041",
+    "stock": 17,
+    "description": "Court Low Sneakers from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-041.svg"
+  },
+  {
+    "id": 42,
+    "name": "Minimal Leather-Look Sneakers",
+    "category": "Shoes",
+    "collection": "Shoes",
+    "price": "\u20b92,899",
+    "color": "White",
+    "sizes": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "sku": "NV-042",
+    "stock": 18,
+    "description": "Minimal Leather-Look Sneakers from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-042.svg"
+  },
+  {
+    "id": 43,
+    "name": "Everyday Knit Trainers",
+    "category": "Shoes",
+    "collection": "Shoes",
+    "price": "\u20b92,499",
+    "color": "Grey",
+    "sizes": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "sku": "NV-043",
+    "stock": 19,
+    "description": "Everyday Knit Trainers from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-043.svg"
+  },
+  {
+    "id": 44,
+    "name": "Classic Chelsea Boots",
+    "category": "Shoes",
+    "collection": "Shoes",
+    "price": "\u20b92,999",
+    "color": "Black",
+    "sizes": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "sku": "NV-044",
+    "stock": 20,
+    "description": "Classic Chelsea Boots from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-044.svg"
+  },
+  {
+    "id": 45,
+    "name": "Minimal Slide Sandals",
+    "category": "Shoes",
+    "collection": "Shoes",
+    "price": "\u20b91,599",
+    "color": "Black",
+    "sizes": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "sku": "NV-045",
+    "stock": 21,
+    "description": "Minimal Slide Sandals from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-045.svg"
+  },
+  {
+    "id": 46,
+    "name": "Premium Loafers",
+    "category": "Shoes",
+    "collection": "Shoes",
+    "price": "\u20b92,799",
+    "color": "Tan",
+    "sizes": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "sku": "NV-046",
+    "stock": 22,
+    "description": "Premium Loafers from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-046.svg"
+  },
+  {
+    "id": 47,
+    "name": "Retro Court Sneakers",
+    "category": "Shoes",
+    "collection": "Shoes",
+    "price": "\u20b92,699",
+    "color": "Cream",
+    "sizes": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "sku": "NV-047",
+    "stock": 23,
+    "description": "Retro Court Sneakers from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-047.svg"
+  },
+  {
+    "id": 48,
+    "name": "Everyday Running Shoes",
+    "category": "Shoes",
+    "collection": "Shoes",
+    "price": "\u20b92,999",
+    "color": "Black",
+    "sizes": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "sku": "NV-048",
+    "stock": 24,
+    "description": "Everyday Running Shoes from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-048.svg"
+  },
+  {
+    "id": 49,
+    "name": "Refined Strap Sandals",
+    "category": "Shoes",
+    "collection": "Shoes",
+    "price": "\u20b91,899",
+    "color": "Brown",
+    "sizes": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "sku": "NV-049",
+    "stock": 25,
+    "description": "Refined Strap Sandals from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-049.svg"
+  },
+  {
+    "id": 50,
+    "name": "Canvas Low Tops",
+    "category": "Shoes",
+    "collection": "Shoes",
+    "price": "\u20b91,999",
+    "color": "White",
+    "sizes": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "sku": "NV-050",
+    "stock": 26,
+    "description": "Canvas Low Tops from NOVA\u00c9. Designed with a clean silhouette, versatile styling and considered everyday comfort.",
+    "image": "/products/product-050.svg"
+  }
+]
